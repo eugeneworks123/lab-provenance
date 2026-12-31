@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lab-provenance"
+version = "0.1.0"
+description = "Local lab data provenance and traceability prototype (synthetic data)"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+tools = ["Pillow>=10"]  # only for tools/make_fixtures.py
+
+[project.scripts]
+provenance = "provenance.phase4_export.cli:main"
+
+[tool.setuptools.package-data]
+"provenance.phase1_foundation" = ["schema.sql"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,13 @@
+{
+  "run_id": "R003",
+  "lab_group": "GroupA",
+  "local_label": "SC-03",
+  "instrument_id": "POT-02",
+  "acquisition_time": "2026-08-19T09:00:00-07:00",
+  "file_version": 1,
+  "units": {
+    "t": "s",
+    "voltage": "V",
+    "current": "units?"
+  }
+}

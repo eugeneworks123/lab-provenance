@@ -1,0 +1,13 @@
+{
+  "run_id": "R002",
+  "lab_group": "GroupB",
+  "local_label": "Batch2-cellB",
+  "instrument_id": "POT-02",
+  "acquisition_time": "2026-08-18T11:00:00-07:00",
+  "file_version": 1,
+  "units": {
+    "t": "s",
+    "voltage": "V",
+    "current": "mA"
+  }
+}

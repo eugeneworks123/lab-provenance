@@ -1,0 +1,1 @@
+Synthetic operator note for R006 (missing acquisition time).

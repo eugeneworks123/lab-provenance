@@ -1,0 +1,13 @@
+{
+  "count": 3,
+  "current_A": {
+    "max": 0.15,
+    "mean": 0.12,
+    "min": 0.09
+  },
+  "voltage_V": {
+    "max": 2.1,
+    "mean": 2.05,
+    "min": 2.0
+  }
+}

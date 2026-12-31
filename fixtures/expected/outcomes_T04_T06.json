@@ -1,0 +1,7 @@
+{
+  "T-04a": {"run": "R003", "step": "P1_003_v1", "status": "BLOCKED", "rule_id": "R-03", "outputs": []},
+  "T-04b": {"run": "R007", "current_mA": 150.0, "current_A": 0.15, "tolerance": 1e-9},
+  "T-06a": {"case": "shared parent", "times_listed": 1},
+  "T-06b": {"case": "reused artifact ID", "status": "BLOCKED", "rule_id": "R-04"},
+  "T-06c": {"case": "injected cycle", "trace_status": "INCOMPLETE", "rule_id": "R-04", "code": "CYCLE_DETECTED"}
+}

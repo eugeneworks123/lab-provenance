@@ -1,0 +1,4 @@
+t_s,voltage_V,current_raw,current_unit_raw,current_A
+0.0,2.1,150.0,mA,0.150000
+1.0,2.05,120.0,mA,0.120000
+2.0,2.0,90.0,mA,0.090000

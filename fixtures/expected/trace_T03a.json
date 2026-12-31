@@ -1,0 +1,118 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "normalized_007_v1",
+      "kind": "DERIVED_DATA",
+      "sha256": "ab45e46e394a847095b482fc6252b7829177fc65bfe4bc4b0b73563d2601bfa8"
+    },
+    {
+      "artifact_id": "raw_007_v1",
+      "kind": "RAW_DATA",
+      "sha256": "d05a3ed6498213a8ef010a1cd933156cba1dba8a426673bf41e121492f7bde93"
+    },
+    {
+      "artifact_id": "summary_007_v1",
+      "kind": "SUMMARY",
+      "sha256": "dfea9e0efad9eb5a01d79b27dd591cac92c7fe1e7831f49a95bc3ae203ff38e9"
+    }
+  ],
+  "contextual_references": [
+    "image_007_v1",
+    "note_007_v1"
+  ],
+  "findings": [
+    {
+      "code": "MISSING_PARENT",
+      "object_id": "metadata_007_v1",
+      "rule_id": "R-01",
+      "severity": "BLOCK"
+    },
+    {
+      "code": "MISSING_TIMEZONE",
+      "object_id": "R007",
+      "rule_id": "R-05",
+      "severity": "WARN"
+    }
+  ],
+  "measurement_quality": "PASS",
+  "result": {
+    "count": 3,
+    "current_A": {
+      "max": 0.15,
+      "mean": 0.12,
+      "min": 0.09
+    },
+    "voltage_V": {
+      "max": 2.1,
+      "mean": 2.05,
+      "min": 2.0
+    }
+  },
+  "runs": [
+    {
+      "acquisition_time": "2026-08-20T14:05:00",
+      "instrument_id": "POT-02",
+      "lab_group": "GroupA",
+      "local_label": "SC-07",
+      "protocol_ref": null,
+      "run_id": "R007",
+      "tz_known": false
+    }
+  ],
+  "sample_resolution": [
+    {
+      "evidence": [
+        {
+          "alias_id": "AL-001",
+          "by": "lab_manager_a",
+          "ref": "transfer_log_2026-08-14.pdf#p2"
+        }
+      ],
+      "run_id": "R007",
+      "sample_id": "SAMPLE-007",
+      "state": "VERIFIED"
+    }
+  ],
+  "steps": [
+    {
+      "inputs": [
+        "metadata_007_v1",
+        "raw_007_v1"
+      ],
+      "method_version": "normalize_current@1.0.0",
+      "outputs": [
+        "normalized_007_v1"
+      ],
+      "parameters": {
+        "factor": 0.001,
+        "from": "mA",
+        "to": "A"
+      },
+      "step_id": "P1_007_v1"
+    },
+    {
+      "inputs": [
+        "normalized_007_v1"
+      ],
+      "method_version": "descriptive_summary@1.0.0",
+      "outputs": [
+        "summary_007_v1"
+      ],
+      "parameters": {
+        "metrics": [
+          "count",
+          "min",
+          "max",
+          "mean"
+        ]
+      },
+      "step_id": "P2_007_v1"
+    }
+  ],
+  "target_id": "summary_007_v1",
+  "trace_status": "INCOMPLETE",
+  "usability": {
+    "cross_lab_comparison": "BLOCKED",
+    "within_run_summary": "BLOCKED"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "samples": [
+    {
+      "sample_id": "SAMPLE-007",
+      "description": "Supercapacitor cell (synthetic)"
+    }
+  ],
+  "aliases": [
+    {
+      "alias_id": "AL-001",
+      "sample_id": "SAMPLE-007",
+      "lab_group": "GroupA",
+      "local_label": "SC-07",
+      "evidence_ref": "transfer_log_2026-08-14.pdf#p2",
+      "established_by": "lab_manager_a",
+      "state": "VERIFIED",
+      "supersedes": null
+    },
+    {
+      "alias_id": "AL-002",
+      "sample_id": "SAMPLE-007",
+      "lab_group": "GroupB",
+      "local_label": "Batch2-cellA",
+      "evidence_ref": "handoff_email_2026-08-15",
+      "established_by": "lab_manager_b",
+      "state": "VERIFIED",
+      "supersedes": null
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Synthetic operator note for R007 (design example, no time zone).
